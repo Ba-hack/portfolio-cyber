@@ -15,11 +15,11 @@ export default function AccueilPage() {
           <p className="mt-2 text-lg text-accent">{siteConfig.titre}</p>
 
           <p className="mt-6 max-w-xl text-muted-foreground">
-            Élève ingénieur généraliste à l'École Centrale Casablanca, je m'oriente vers la **Gouvernance, les Risques et la Conformité (GRC)** en cybersécurité. Autonome et avant tout pratique, je m'appuie sur mon socle technique en sécurité offensive et défensive, forgé à travers des labs personnels et des projets concrets, pour mieux évaluer les menaces réelles et structurer des mesures de protection adaptées. Je maintiens également une veille active sur l'actualité cybersécurité et l'évolution des référentiels normatifs afin de rester à jour sur les enjeux du secteur.
+            Élève ingénieur généraliste à l&apos;École Centrale Casablanca, je m&apos;oriente vers la **Gouvernance, les Risques et la Conformité (GRC)** en cybersécurité. Autonome et avant tout pratique, je m&apos;appuie sur mon socle technique en sécurité offensive et défensive, forgé à travers des labs personnels et des projets concrets, pour mieux évaluer les menaces réelles et structurer des mesures de protection adaptées. Je maintiens également une veille active sur l&apos;actualité cybersécurité et l&apos;évolution des référentiels normatifs afin de rester à jour sur les enjeux du secteur.
           </p>
 
           <p className="mt-4 max-w-xl text-muted-foreground">
-            Je recherche maintenant un **stage de fin d'études (PFE) en GRC à partir de mai 2027**.
+            Je recherche maintenant un **stage de fin d&apos;études (PFE) en GRC à partir de mai 2027**.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-4">
