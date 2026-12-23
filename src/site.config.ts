@@ -11,7 +11,7 @@ export const siteConfig = {
   // Nom affiché dans l'en-tête, le pied de page et les métadonnées SEO.
   name: "Serigne Saliou BA",
   // Titre/spécialité en une ligne, affiché sur l'accueil.
-  titre: "Élève ingénieur — cybersécurité offensive et défensive, IT/OT",
+  titre: "Élève ingénieur — GRC",
   // Courte description utilisée par défaut pour le SEO (balise <meta description>).
   description:
     "Portfolio de projets en cybersécurité offensive et défensive (Red Team, Blue Team, IT/OT).",
